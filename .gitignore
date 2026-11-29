@@ -1,0 +1,10 @@
+# Ignore local workspace folders and build artifacts
+草稿/
+成品/
+dist/
+bin/
+obj/
+*.bak
+*.user
+*.suo
+AudioPlaybackConnector.json
